@@ -8,5 +8,3 @@ Arknights剧情编写器，通过易用的的命令行创建明日方舟标准�
     <img src="https://api.star-history.com/svg?repos=yige-yigeren/My-Arknights-Story&type=Date" alt="Star History Chart">
   </a>
 </p>
-
-仓库所有者的原创贡献适用 [MIT NC](LICENSE)，上游内容保留 [MIT](LICENSE.upstream) 许可。
